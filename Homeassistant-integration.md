@@ -15,15 +15,15 @@ The in-topic consumes JSON formatted data with the following structure:
 	"color": {  
 		"r": 255,
 		"g": 100,
-		"b": 10
-		"w": 0
+		"b": 10,
+		"w": 0,
 		"r2": 0,
 		"g2": 0,
 		"b2": 0
-		"w2": 0
+		"w2": 0,
 		"r3": 0,
 		"g3": 0,
-		"b3": 0
+		"b3": 0,
 		"w3": 0
 	},
 	"speed": 194,
@@ -49,15 +49,15 @@ Example:
 	"color": {  
 		"r": 255,
 		"g": 100,
-		"b": 10
-		"w": 0
+		"b": 10,
+		"w": 0,
 		"r2": 0,
 		"g2": 0,
-		"b2": 0
-		"w2": 0
+		"b2": 0,
+		"w2": 0,
 		"r3": 0,
 		"g3": 0,
-		"b3": 0
+		"b3": 0,
 		"w3": 0
 	},
 	"speed": 194,
