@@ -12,7 +12,7 @@ Here we have collected some useful information to get started with McLighting.
 * WebSocket-API
 * MQTT-API
 ## Clients
-* Homeassistant integration
+* [Homeassistant integration](https://github.com/Fablab-Luenen/McLighting/wiki/Homeassistant-integration)
 * Homebridge with Siri
 * Pebble
 * Autocycling
