@@ -19,7 +19,7 @@ The in-topic consumes JSON formatted data with the following structure:
 		"w": 0,
 		"r2": 0,
 		"g2": 0,
-		"b2": 0
+		"b2": 0,
 		"w2": 0,
 		"r3": 0,
 		"g3": 0,
