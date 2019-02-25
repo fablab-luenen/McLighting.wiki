@@ -1,0 +1,18 @@
+# Welcome to the McLighting (RGBW) wiki!
+Here we have collected some useful information to get started with McLighting.
+
+## Installation
+* Software installation
+* Hardware
+* Button control
+* GY-33
+* Remote Control
+## API documentation
+* HTTP REST-API
+* WebSocket-API
+* MQTT-API
+## Clients
+* Homeassistant integration
+* Homebridge with Siri
+* Pebble
+* Autocycling
