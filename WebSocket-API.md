@@ -129,7 +129,7 @@ Get status info as JSON.
 Result:
 ```
 {
-  "mode":2,
+  "mode":5,
   "ws2812fx_mode":0,
   "ws2812fx_mode_name":"Static",
   "speed":255,
