@@ -196,13 +196,15 @@ mqtt_host: 192.168.0.10 (max. 64 chars)
 mqtt_port: 1883 (0-65535)
 mqtt_user: mqtt_user (max. 32 chars)
 mqtt_pass: mqtt-passw0rd (max. 32 chars)
-ws_cnt:    Number of pixels (integer between 1-9999)
-ws_rgbo:   RGB Pixel Order (Any combination of the chars r, g, b and w.
-                            Every char is only allowed once, <ws_rgbo>
-                            must contain r, g, b, and can contain w.)
-ws_pin:    GPIO PIN for data line (integer between 0-99. Valid are 16/5/4/0/2/14/12/13/15/3/1)
-ws_fxopt: 
+ws_cnt:    194 (1-9999 Number of pixels.
+ws_rgbo:   GRBW (RGB Pixel Order: Any combination of the chars r, g, b and w.
+                                  Every char is only allowed once, <ws_rgbo>
+                                  must contain r, g, b, and can contain w.)
+ws_pin:    3 (0-99. GPIO PIN for data line. Valid are 16/5/4/0/2/14/12/13/15/3/1)
+ws_fxopt:  48 (0-255).
 ```
+See [WS2812FX documentation](https://github.com/kitesurfer1404/WS2812FX/blob/master/extras/WS2812FX%20Users%20Guide.md#even-more-about-segments) for more infos. regarding how to use ```<ws_fxopt>```.
+
 ### Response
 ```
 {
