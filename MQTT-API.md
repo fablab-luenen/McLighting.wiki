@@ -12,4 +12,4 @@ or you can configure it later via UI, Websocket-API or Rest-API.
 McLighting listens for commands on the topic ```<HOSTNAME>/in``` and responds on ```<HOSTNAME>/out```.
 
 # MQTT API
-The MQTT API has essentially the same commands as the WebSocket-API.
+The MQTT API has essentially the same commands as the [WebSocket-API](https://github.com/FabLab-Luenen/McLighting/wiki/WebSocket-API).
