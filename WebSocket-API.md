@@ -2,28 +2,42 @@
 The WebSocket server runs at ws://ESP_IP_ADDRESS_OR_HOSTNAME:81/
 
 ## Payload: ```#<hexrgb>```
-Set default color of the strip.
+Set main color of the strip.
 
-Where ```<hexrgb>``` is the color as a hex value, e.g. ```0004d2ff```.
+Where ```<hexrgb>``` is the color as a WRGB hex value, e.g. ```0004d2ff```.
+
+Result: OK
+
+## Payload: ```##<hexrgb>```
+Set background color of the strip.
+
+Where ```<hexrgb>``` is the color as a WRGB hex value, e.g. ```0004d2ff```.
+
+Result: OK
+
+## Payload: ```###<hexrgb>```
+Set extra color of the strip.
+
+Where ```<hexrgb>``` is the color as a WRGB hex value, e.g. ```0004d2ff```.
 
 Result: OK
 
 ## Payload: ```*<hexrgb>```
-Set default color of the strip and light all LEDs in that color.
+Set main color of the strip and light all LEDs in that color. This is equal to WS2812FX mode "Static".
 
-Where ```<hexrgb>``` is the color as a hex value, e.g. ```0004d2ff```.
+Where ```<hexrgb>``` is the color as a WRGB hex value, e.g. ```0004d2ff```.
 
 Result: OK
 
 ## Payload: ```!<numled><hexrgb>```
-Where ```<numled>``` is the number of the led (start index is 00), e.g. 04 would be the 5th LED. Where ```<hexrgb>``` is the color as a hex value, e.g. ```0004d2ff```.
+Where ```<numled>``` is the number of the led (start index is 00), e.g. 04 would be the 5th LED. Where ```<hexrgb>``` is the color as a WRGB hex value, e.g. ```0004d2ff```.
 
 Light single LEDs in the given color.
 
 Result: OK
 
 ## Payload: ```+[numled][hexrgb]+[numled][hexrgb]+[numled][hexrgb] [...]```
-Where ```<numled>``` is the number of the led (start index is 00), e.g. 04 would be the 5th LED. Where ```<hexrgb>``` is the color as a hex value, e.g. ```0004d2ff```.
+Where ```<numled>``` is the number of the led (start index is 00), e.g. 04 would be the 5th LED. Where ```<hexrgb>``` is the color as a WRGB hex value, e.g. ```0004d2ff```.
 
 Light multiple LEDs in the given colors.
 
@@ -32,7 +46,7 @@ Result: OK
 ## Payload: ```R[r_start][r_end][hexrgb] [...]```
 Light multiple LED ranges in the given colors.
 
-Where <r_start> is the first index of the range (start index is 00). Where <r_end> is the last index of the range. Where <hexrgb> is the color as a hex value, e.g. ```0004d2ff```.
+Where <r_start> is the first index of the range (start index is 00). Where <r_end> is the last index of the range. Where <hexrgb> is the color as a WRGB hex value, e.g. ```0004d2ff```.
 
 This command can be daisy chained!
 
