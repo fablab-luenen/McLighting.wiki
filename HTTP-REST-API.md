@@ -89,36 +89,66 @@ This returns the full [GET] /status JSON
 Returns the brightness value.
 
 Warning! This request returns a simple plain text answer!
+
 ```
 A value from 0 to 100.
+```
 [GET] /set_speed HTTP/1.0
 Sets the effect speed to the given value.
 
-Parameters
+### Parameters
+```
 d: Value from 0 (max slow) to 255 (full speed)
-Response
+```
+### Response
 This returns the full [GET] /status JSON
 ## [GET] /get_speed HTTP/1.0
 Gets the effect speed as value.
 
+### Response
 Warning! This request returns a simple plain text answer!
 
-A value from 0 to 255.
+```
+A value from 0 to 255
+```
 ## [GET] /get_switch HTTP/1.0
 Gets the light status (switch on/off) as boolean value.
 
+### Response
 Warning! This request returns a simple plain text boolean answer!
 
-0 or 1.
+```
+0 or 1
+```
 ## [GET] /get_color HTTP/1.0
-Gets the current light color as RGB HEX value.
+Gets the current strip main-color as WRGB HEX value.
+
+### Response
+Warning! This request returns a simple plain text answer!
+
+```
+Value as hex WITHOUT the leading '#' , e.g. 0000FFFF.
+```
+## [GET] /get_color2 HTTP/1.0
+Gets the current strip background-color as WRGB HEX value.
+
+### Response
+Warning! This request returns a simple plain text answer!
+
+```
+Value as hex WITHOUT the leading '#' , e.g. 0000FFFF.
+```
+## [GET] /get_color3 HTTP/1.0
+Gets the current strip xtra-color as WRGB HEX value.
 
 Warning! This request returns a simple plain text answer!
 
-Value as hex WITHOUT the leading '#' , e.g. 00FFFF.
-[GET] /off HTTP/1.0
+```
+Value as hex WITHOUT the leading '#' , e.g. 0000FFFF.
+```
+## [GET] /off HTTP/1.0
 Turns all leds immedately off.
-
+### Response
 This returns the full [GET] /status JSON
 ## [GET] /<lightmode> HTTP/1.0
 Note: Deprecated in v2, use /set_mode instead. Will be removed in future versions.
@@ -148,13 +178,19 @@ r3: Value for red (0-255)
 g3: Value for green (0-255)
 b3: Value for blue (0-255)
 w3: Value for blue (0-255)
-d: Value for delay as ms (0-255)
 ```
 ```
-rgb: Value for color as HEX RGB value, e.g. 0004d2ff
-rgb2: Value for color as HEX RGB value, e.g. 0004d2ff
-rgb3: Value for color as HEX RGB value, e.g. 0004d2ff
-d: Value for delay as ms (0-255)
+rgb: Value for color as HEX WRGB value, e.g. 0004d2ff
+rgb2: Value for color as HEX WRGB value, e.g. 0004d2ff
+rgb3: Value for color as HEX WRGB value, e.g. 0004d2ff
+```
+```
+c: Value for brightness (0-100)
+OR
+p: Value for brightness (0-255)
+```
+```
+s: Value for speed (0-255)
 ```
 ### Response
 This returns the full [GET] /status JSON
@@ -227,31 +263,48 @@ Returns the list of available animation modes as JSON.
 ## [GET] /set_mode HTTP/1.0
 Activates the given animation mode.
 
-Parameters
+### Parameters
+```
 m: Animation ID (see /get_modes for a list of all IDs)
-
+```
+```
 r: Value for red (0-255)
 g: Value for green (0-255)
 b: Value for blue (0-255)
-OR
-rgb: Value for color as HEX RGB value, e.g. 04d2ff
-
-
+w: Value for blue (0-255)
+r2: Value for red (0-255)
+g2: Value for green (0-255)
+b2: Value for blue (0-255)
+w2: Value for blue (0-255)
+r3: Value for red (0-255)
+g3: Value for green (0-255)
+b3: Value for blue (0-255)
+w3: Value for blue (0-255)
+```
+```
+rgb: Value for color as HEX WRGB value, e.g. 0004d2ff
+rgb2: Value for color as HEX WRGB value, e.g. 0004d2ff
+rgb3: Value for color as HEX WRGB value, e.g. 0004d2ff
+```
+```
 c: Value for brightness (0-100)
 OR
 p: Value for brightness (0-255)
-
-
+```
+```
 s: Value for speed (0-255)
-Response
+```
+### Response
 This returns the full [GET] /status JSON
 # SPIFFS webserver
 ## [GET] /list HTTP/1.0
 Lists all files in a directory in a SPIFFS filesystem.
 
+
+### Parameter:
 ```
-Parameter:
 dir: Directory (e.g. /)
+### Response
 
 Result: [application/json]
 [
