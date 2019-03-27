@@ -143,14 +143,19 @@ Note: Deprecated in v2, use /set_mode instead. Will be removed in future version
 
 Sets the lightmode where <lightmode> is one of the following:
 
-Lightmode	Desciption
-all	Turn all LEDs on in the given or previously set color.
-wipe	Turn all LEDs on in the given or previously set color, with wipe effect.
-rainbow	Starts rainbow effect.
-rainbowCycle	Starts rainbow cycle effect.
-theaterchase	Starts theaterchase effect in the given or previously set color.
-theaterchaseRainbow	Starts theaterchase effect with changing colors.
-tv	Starts TV simulator.
+|Lightmode|Desciption|
+|---------|----------|
+|auto     |Starts autocycling.|
+|tv	  |Starts TV simulator, if defined ENABLE_TV.|
+|e131	  |Starts E1.31 mode, if defined ENABLE_E131|
+|all	  |Turn all LEDs on in the given or previously set color.|
+| |the folowing only, if defined ENABALE_LEGACY_ANIMATIONS.|
+|wipe	  |Turn all LEDs on in the given or previously set color, with wipe effect.|
+|rainbow  |Starts rainbow effect.|
+|rainbowcycle|Starts rainbow cycle effect.|
+|theaterchase|Starts theaterchase effect in the given or previously set color.|
+|twinklerandom|Starts twinklerandom effect with changing colors.|
+|theaterchaserainbow|Starts theaterchase effect with changing colors.|
 ### Parameters
 Give either the red, green, blue and white value separate (as an integer ranging from 0 to 255) or give as a single WRGB hex value
 ```
