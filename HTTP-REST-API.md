@@ -304,8 +304,9 @@ Lists all files in a directory in a SPIFFS filesystem.
 ### Parameter:
 ```
 dir: Directory (e.g. /)
+```
 ### Response
-
+```
 Result: [application/json]
 [
   {
@@ -332,18 +333,20 @@ Error:
 ## [GET] /format_spiffs HTTP/1.0
 Formats the SPIFFS filesystem and erases all data.
 Warning! This request returns a simple plain text answer!
-
+### Response
 ```
 Formatting SPIFFS...
 ```
 ## [PUT] /edit HTTP/1.0
 Create new file
 
-```
-Parameter:
-First parameter: Filename as full path, e.g. /test.htm
 
-Result: [text/plain]
+### Parameter
+```
+First parameter: Filename as full path, e.g. /test.htm
+```
+###Response
+```[text/plain]
 (empty)
 
 Error:
@@ -355,11 +358,12 @@ Error:
 ## [DELETE] /edit HTTP/1.0
 Delete file.
 
+### Parameter
 ```
-Parameter:
 First parameter: Filename as full path, e.g. /test.htm
-
-Result: [text/plain]
+### Response
+```
+[text/plain]
 (empty)
 
 Error:
@@ -369,10 +373,13 @@ Error:
 ```
 ## [POST] /edit HTTP/1.0
 Upload file.
-```
-Parameter:
-Multipart upload.
 
-Result: [text/plain]
+### Parameter
+```
+Multipart upload.
+```
+### Response
+```
+[text/plain]
 (empty)
 ```
