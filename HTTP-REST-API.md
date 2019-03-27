@@ -1,8 +1,8 @@
 # Generic
-## [GET] /status HTTP/1.0
+## `[GET] /status HTTP/1.0`
 This returns a JSON containing the current mode, delay, brightness and color.
 ### Response
-```
+```json
 {
   "mode":5,
   "ws2812fx_mode":0,
@@ -12,11 +12,11 @@ This returns a JSON containing the current mode, delay, brightness and color.
   "color":[0,255,57,0,0,0,0,0,0,0,0,0]
 }
 ```
-## [GET] /esp_status HTTP/1.0
+## `[GET] /esp_status HTTP/1.0`
 This returns a JSON containing the current status of the ESP8266 with following stats:
 
 ### Response
-```
+```json
 {
   "HOSTNAME":"McLightingRGBW",
   "version":"2.2.3.rgbw.3c",
@@ -31,7 +31,7 @@ This returns a JSON containing the current status of the ESP8266 with following 
   "cpu_freq":160,
   "chip_id":1458415,
   "animation_lib":"WS2812FX_DMA",
-  "ws2812_pin":3,"
+  "ws2812_pin":3,
   "led_count":194,
   "rgb_order":"GRBW",
   "rgbw_mode":"ON",
@@ -50,29 +50,29 @@ This returns a JSON containing the current status of the ESP8266 with following 
   "state_save":"SPIFFS"
 }
 ```
-## [GET] /restart HTTP/1.0
+## `[GET] /restart HTTP/1.0`
 Through this API endpoint you can resart your ESP.
 ### Response
-Warning! This request returns a simple plain text answer!
+> Warning! This request returns a simple plain text answer!
 ```
 restarting...
 ```
-## [GET] /reset_wlan HTTP/1.0
+## `[GET] /reset_wlan HTTP/1.0`
 Resets WLAN settings and restarts the ESP8266.
 ### Response
-Warning! This request returns a simple plain text answer!
+> Warning! This request returns a simple plain text answer!
 ```
 Restarting into captive portal...
 ```
-## [GET] /start_config_ap HTTP/1.0
+## `[GET] /start_config_ap HTTP/1.0`
 Start the config AP.
 ### Response
-Warning! This request returns a simple plain text answer!
+> Warning! This request returns a simple plain text answer!
 ```
 Starting config AP ...
 ```
 # Light control
-## [GET] /set_brightness HTTP/1.0
+## `[GET] /set_brightness HTTP/1.0`
 Sets the brightness to the given value.
 
 ### Parameters
@@ -84,14 +84,14 @@ c: Value from 0 (off) to 100 (full brightness)
 ### Response
 This returns the full [GET] /status JSON
 
-## [GET] /get_brightness HTTP/1.0
+## `[GET] /get_brightness HTTP/1.0`
 Returns the brightness value.
 ### Response
-Warning! This request returns a simple plain text answer!
+> Warning! This request returns a simple plain text answer!
 ```
 A value from 0 to 100.
 ```
-[GET] /set_speed HTTP/1.0
+## `[GET] /set_speed HTTP/1.0`
 Sets the effect speed to the given value.
 ### Parameters
 ```
@@ -99,46 +99,46 @@ d: Value from 0 (max slow) to 255 (full speed)
 ```
 ### Response
 This returns the full [GET] /status JSON
-## [GET] /get_speed HTTP/1.0
+## `[GET] /get_speed HTTP/1.0`
 Gets the effect speed as value.
 ### Response
-Warning! This request returns a simple plain text answer!
+> Warning! This request returns a simple plain text answer!
 ```
 A value from 0 to 255
 ```
-## [GET] /get_switch HTTP/1.0
+## `[GET] /get_switch HTTP/1.0`
 Gets the light status (switch on/off) as boolean value.
 ### Response
-Warning! This request returns a simple plain text boolean answer!
+> Warning! This request returns a simple plain text boolean answer!
 ```
 0 or 1
 ```
-## [GET] /get_color HTTP/1.0
+## `[GET] /get_color HTTP/1.0`
 Gets the current strip main-color as WRGB HEX value.
 ### Response
-Warning! This request returns a simple plain text answer!
+> Warning! This request returns a simple plain text answer!
 ```
 Value as hex WITHOUT the leading '#' , e.g. 0000FFFF.
 ```
-## [GET] /get_color2 HTTP/1.0
+## `[GET] /get_color2 HTTP/1.0`
 Gets the current strip background-color as WRGB HEX value.
 ### Response
-Warning! This request returns a simple plain text answer!
+> Warning! This request returns a simple plain text answer!
 ```
 Value as hex WITHOUT the leading '#' , e.g. 0000FFFF.
 ```
-## [GET] /get_color3 HTTP/1.0
+## `[GET] /get_color3 HTTP/1.0`
 Gets the current strip xtra-color as WRGB HEX value.
 ### Response
-Warning! This request returns a simple plain text answer!
+> Warning! This request returns a simple plain text answer!
 ```
 Value as hex WITHOUT the leading '#' , e.g. 0000FFFF.
 ```
-## [GET] /off HTTP/1.0
+## `[GET] /off HTTP/1.0`
 Turns all leds immedately off.
 ### Response
 This returns the full [GET] /status JSON
-## [GET] /<lightmode> HTTP/1.0
+## `[GET] /<lightmode> HTTP/1.0`
 Note: Deprecated in v2, use /set_mode instead. Will be removed in future versions.
 
 Sets the lightmode where <lightmode> is one of the following:
@@ -187,7 +187,7 @@ s: Value for speed (0-255)
 ```
 ### Response
 This returns the full [GET] /status JSON
-## [GET] /conf HTTP/1.0
+## `[GET] /conf HTTP/1.0`
 Change LED settings on the fly
 ### Parameters
 ```
@@ -206,7 +206,7 @@ ws_fxopt:  48 (0-255).
 See [WS2812FX documentation](https://github.com/kitesurfer1404/WS2812FX/blob/master/extras/WS2812FX%20Users%20Guide.md#even-more-about-segments) for more infos. regarding how to use ```<ws_fxopt>```.
 
 ### Response
-```
+```json
 {
   "hostname":"McLightingRGBW",
   "mqtt_host":"192.168.0.10",
@@ -219,10 +219,10 @@ See [WS2812FX documentation](https://github.com/kitesurfer1404/WS2812FX/blob/mas
   "ws_fxopt":48
 }
 ```
-## [GET] /get_modes HTTP/1.0 (Version >= 2.0)
+## `[GET] /get_modes HTTP/1.0 (Version >= 2.0)`
 Returns the list of available animation modes as JSON.
 ### Response
-```
+```json
 [
   {
     "mode":"off",
@@ -252,10 +252,13 @@ Returns the list of available animation modes as JSON.
     "mode": 2,
     "name": "Breath"
   },
-  ...
+  { 
+    "mode": "...",
+    "name": "..."
+  }
 ]
 ```
-## [GET] /set_mode HTTP/1.0
+## `[GET] /set_mode HTTP/1.0`
 Activates the given animation mode
 ### Parameters
 ```
@@ -291,7 +294,7 @@ s: Value for speed (0-255)
 ### Response
 This returns the full [GET] /status JSON
 # SPIFFS webserver
-## [GET] /list HTTP/1.0
+## `[GET] /list HTTP/1.0`
 Lists all files in a directory in a SPIFFS filesystem.
 ### Parameter:
 ```
@@ -322,14 +325,14 @@ dir: Directory (e.g. /)
 Error:
 [500] BAD ARGS (text/plain): No parameter given.
 ```
-## [GET] /format_spiffs HTTP/1.0
+## `[GET] /format_spiffs HTTP/1.0`
 Formats the SPIFFS filesystem and erases all data.
-Warning! This request returns a simple plain text answer!
+> Warning! This request returns a simple plain text answer!
 ### Response
 ```
 Formatting SPIFFS...
 ```
-## [PUT] /edit HTTP/1.0
+## `[PUT] /edit HTTP/1.0`
 Create new file
 ### Parameter
 ```
@@ -345,7 +348,7 @@ Error:
 [500] FILE EXISTS (text/plain): File already exists.
 [500] CREATE FAILED (text/plain): File creation error.
 ```
-## [DELETE] /edit HTTP/1.0
+## `[DELETE] /edit HTTP/1.0`
 Delete file.
 ### Parameter
 ```
@@ -361,7 +364,7 @@ Error:
 [500] BAD PATH (text/plain): Path not valid.
 [404] FileNotFound (text/plain): File not found.
 ```
-## [POST] /edit HTTP/1.0
+## `[POST] /edit HTTP/1.0`
 Upload file.
 ### Parameter
 ```
