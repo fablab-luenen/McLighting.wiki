@@ -76,19 +76,20 @@ Starting config AP ...
 ## [GET] /set_brightness HTTP/1.0
 Sets the brightness to the given value.
 
-Parameters
+### Parameters
 Only use one of the two possible parameters!
-
+```
 p: Value from 0 (off) to 255 (full brightness)
 c: Value from 0 (off) to 100 (full brightness)
-Response
+```
+### Response
 This returns the full [GET] /status JSON
 
 ## [GET] /get_brightness HTTP/1.0
 Returns the brightness value.
 
 Warning! This request returns a simple plain text answer!
-
+```
 A value from 0 to 100.
 [GET] /set_speed HTTP/1.0
 Sets the effect speed to the given value.
@@ -274,6 +275,13 @@ Result: [application/json]
 
 Error:
 [500] BAD ARGS (text/plain): No parameter given.
+```
+## [GET] /format_spiffs HTTP/1.0
+Formats the SPIFFS filesystem and erases all data.
+Warning! This request returns a simple plain text answer!
+
+```
+Formatting SPIFFS...
 ```
 ## [PUT] /edit HTTP/1.0
 Create new file
