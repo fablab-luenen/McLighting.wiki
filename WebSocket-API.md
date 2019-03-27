@@ -36,7 +36,7 @@ Where <r_start> is the first index of the range (start index is 00). Where <r_en
 
 This command can be daisy chained!
 
-Example: R0009ffffffR1019ff0000 lights the first 10 LEDs white and the next 10 red Result: OK
+Example: R000900ffffffR101900ff0000 lights the first 10 LEDs white and the next 10 red Result: OK
 
 ## Payload: ```?<speed>```
 Set speed.
