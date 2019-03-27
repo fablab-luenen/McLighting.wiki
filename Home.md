@@ -9,7 +9,7 @@ Here we have collected some useful information to get started with McLighting.
 * Remote Control
 ## API documentation
 * HTTP REST-API
-* WebSocket-API
+* [WebSocket-API](https://github.com/FabLab-Luenen/McLighting/wiki/WebSocket-API)
 * MQTT-API
 ## Clients
 * [Homeassistant integration](https://github.com/Fablab-Luenen/McLighting/wiki/Homeassistant-integration)
