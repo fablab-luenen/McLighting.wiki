@@ -10,9 +10,9 @@ Here we have collected some useful information to get started with McLighting.
 ## API documentation
 * [HTTP REST-API](https://github.com/FabLab-Luenen/McLighting/wiki/HTTP-REST-API)
 * [WebSocket-API](https://github.com/FabLab-Luenen/McLighting/wiki/WebSocket-API)
-* [MQTT-API](https://github.com/FabLab-Luenen/McLighting/wiki/WebSocket-API)
+* [MQTT-API](https://github.com/FabLab-Luenen/McLighting/wiki/MQTT-API)
 ## Clients
-* [Homeassistant integration](https://github.com/Fablab-Luenen/McLighting/wiki/MQTT-API)
+* [Homeassistant integration](https://github.com/FabLab-Luenen/McLighting/wiki/Homeassistant-integration)
 * Homebridge with Siri
 * Pebble
 * [Autocycling](https://github.com/Fablab-Luenen/McLighting/wiki/Autocycling)
