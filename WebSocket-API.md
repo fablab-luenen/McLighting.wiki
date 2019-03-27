@@ -2,14 +2,14 @@
 The WebSocket server runs at ws://ESP_IP_ADDRESS_OR_HOSTNAME:81/
 
 ## Payload: ```#<hexrgb>```
-Set default color of the lamp.
+Set default color of the strip.
 
 Where ```<hexrgb>``` is the color as a hex value, e.g. ```0004d2ff```.
 
 Result: OK
 
 ## Payload: ```*<hexrgb>```
-Set default color of the lamp and light all LEDs in that color.
+Set default color of the strip and light all LEDs in that color.
 
 Where ```<hexrgb>``` is the color as a hex value, e.g. ```0004d2ff```.
 
@@ -120,6 +120,7 @@ or
 * ```auto``` (Starts autocycling.)
 * ```tv``` (Starts TV simulator. This is only available, if ``` define ENABLE_TV``` in ```definitions.h``` is set.)
 * ```e131``` (Starts E1.31 Mode. This is only available, if ``` define ENABLE_E131``` in ```definitions.h``` is set.)
+
 Result: OK
 
 ## Payload: ```$```
