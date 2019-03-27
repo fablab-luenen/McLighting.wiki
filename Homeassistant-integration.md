@@ -26,7 +26,8 @@ The in-topic consumes JSON formatted data with the following structure:
 		"b3": 0,
 		"w3": 0
 	},
-	"speed": 194,
+	"white_value": 0,
+        "speed": 194,
 	"color_temp": 24,
 	"effect": "Rainbow",
 	"state": "ON"
@@ -34,7 +35,8 @@ The in-topic consumes JSON formatted data with the following structure:
 ```
 ### in-topic parameters
 * brightness: Value 0 - 255
-* color: Structure with Red (r), Green (g) and Blue (b) values 0 - 255
+* color: Structure with Red (r), Green (g), Blue (b) and White (w) values 0 - 255
+* white_value: values 0 - 255
 * color_temp: Color temperature in [mireds](https://en.wikipedia.org/wiki/Mired)
 * effect: Name of the effect like defined in [WS2812FX](https://github.com/Fablab-luenen/McLighting/blob/master/clients/HomeAssistant/light.yaml) - case sensitive.
 * state: "ON" or "OFF"
@@ -60,7 +62,8 @@ Example:
 		"b3": 0,
 		"w3": 0
 	},
-	"speed": 194,
+	"white_value": 0,
+        "speed": 194,
 	"color_temp": 24,
 	"brightness": 100,
 	"effect": "Static"
