@@ -8,7 +8,7 @@ Here we have collected some useful information to get started with McLighting.
 * GY-33
 * Remote Control
 ## API documentation
-* HTTP REST-API
+* [HTTP REST-API](https://github.com/FabLab-Luenen/McLighting/wiki/HTTP-REST-API)
 * [WebSocket-API](https://github.com/FabLab-Luenen/McLighting/wiki/WebSocket-API)
 * [MQTT-API](https://github.com/FabLab-Luenen/McLighting/wiki/WebSocket-API)
 ## Clients
