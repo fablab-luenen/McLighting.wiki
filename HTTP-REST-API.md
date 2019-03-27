@@ -1,7 +1,7 @@
 # Generic
 ## [GET] /status HTTP/1.0
 This returns a JSON containing the current mode, delay, brightness and color.
-
+### Response
 ```
 {
   "mode":5,
@@ -15,6 +15,7 @@ This returns a JSON containing the current mode, delay, brightness and color.
 ## [GET] /esp_status HTTP/1.0
 This returns a JSON containing the current status of the ESP8266 with following stats:
 
+### Response
 ```
 {
   "HOSTNAME":"McLightingRGBW",
@@ -51,24 +52,22 @@ This returns a JSON containing the current status of the ESP8266 with following 
 ```
 ## [GET] /restart HTTP/1.0
 Through this API endpoint you can resart your ESP.
-
+### Response
 Warning! This request returns a simple plain text answer!
 ```
 restarting...
 ```
 ## [GET] /reset_wlan HTTP/1.0
 Resets WLAN settings and restarts the ESP8266.
-
+### Response
 Warning! This request returns a simple plain text answer!
-
 ```
 Restarting into captive portal...
 ```
 ## [GET] /start_config_ap HTTP/1.0
 Start the config AP.
-
+### Response
 Warning! This request returns a simple plain text answer!
-
 ```
 Starting config AP ...
 ```
@@ -87,15 +86,13 @@ This returns the full [GET] /status JSON
 
 ## [GET] /get_brightness HTTP/1.0
 Returns the brightness value.
-
+### Response
 Warning! This request returns a simple plain text answer!
-
 ```
 A value from 0 to 100.
 ```
 [GET] /set_speed HTTP/1.0
 Sets the effect speed to the given value.
-
 ### Parameters
 ```
 d: Value from 0 (max slow) to 255 (full speed)
@@ -104,45 +101,36 @@ d: Value from 0 (max slow) to 255 (full speed)
 This returns the full [GET] /status JSON
 ## [GET] /get_speed HTTP/1.0
 Gets the effect speed as value.
-
 ### Response
 Warning! This request returns a simple plain text answer!
-
 ```
 A value from 0 to 255
 ```
 ## [GET] /get_switch HTTP/1.0
 Gets the light status (switch on/off) as boolean value.
-
 ### Response
 Warning! This request returns a simple plain text boolean answer!
-
 ```
 0 or 1
 ```
 ## [GET] /get_color HTTP/1.0
 Gets the current strip main-color as WRGB HEX value.
-
 ### Response
 Warning! This request returns a simple plain text answer!
-
 ```
 Value as hex WITHOUT the leading '#' , e.g. 0000FFFF.
 ```
 ## [GET] /get_color2 HTTP/1.0
 Gets the current strip background-color as WRGB HEX value.
-
 ### Response
 Warning! This request returns a simple plain text answer!
-
 ```
 Value as hex WITHOUT the leading '#' , e.g. 0000FFFF.
 ```
 ## [GET] /get_color3 HTTP/1.0
 Gets the current strip xtra-color as WRGB HEX value.
-
+### Response
 Warning! This request returns a simple plain text answer!
-
 ```
 Value as hex WITHOUT the leading '#' , e.g. 0000FFFF.
 ```
@@ -196,21 +184,21 @@ s: Value for speed (0-255)
 This returns the full [GET] /status JSON
 ## [GET] /conf HTTP/1.0
 Change LED settings on the fly
-
 ### Parameters
 ```
-hostname:  McLightingRGBW
-mqtt_host: 192.168.0.10
-mqtt_port: 1883
-mqtt_user: mqtt_user
-mqtt_pass: mqtt-passw0rd
-ws_cnt:    Number of pixels (number)
-ws_rgbo:   RGB Pixel Order
-ws_pin:    GPIO PIN for data line (16/5/4/0/2/14/12/13/15/3/1)
+hostname:  McLightingRGBW (max. 64 chars)
+mqtt_host: 192.168.0.10 (max. 64 chars)
+mqtt_port: 1883 (0-65535)
+mqtt_user: mqtt_user (max. 32 chars)
+mqtt_pass: mqtt-passw0rd (max. 32 chars)
+ws_cnt:    Number of pixels (integer between 1-9999)
+ws_rgbo:   RGB Pixel Order (Any combination of the chars r, g, b and w.
+                            Every char is only allowed once, <ws_rgbo>
+                            must contain r, g, b, and can contain w.)
+ws_pin:    GPIO PIN for data line (integer between 0-99. Valid are 16/5/4/0/2/14/12/13/15/3/1)
 ws_fxopt: 
 ```
 ### Response
-
 ```
 {
   "hostname":"McLightingRGBW",
@@ -226,7 +214,7 @@ ws_fxopt:
 ```
 ## [GET] /get_modes HTTP/1.0 (Version >= 2.0)
 Returns the list of available animation modes as JSON.
-
+### Response
 ```
 [
   {
@@ -261,8 +249,7 @@ Returns the list of available animation modes as JSON.
 ]
 ```
 ## [GET] /set_mode HTTP/1.0
-Activates the given animation mode.
-
+Activates the given animation mode
 ### Parameters
 ```
 m: Animation ID (see /get_modes for a list of all IDs)
@@ -299,15 +286,13 @@ This returns the full [GET] /status JSON
 # SPIFFS webserver
 ## [GET] /list HTTP/1.0
 Lists all files in a directory in a SPIFFS filesystem.
-
-
 ### Parameter:
 ```
 dir: Directory (e.g. /)
 ```
 ### Response
 ```
-Result: [application/json]
+[application/json]
 [
   {
     "type": "file",
@@ -339,8 +324,6 @@ Formatting SPIFFS...
 ```
 ## [PUT] /edit HTTP/1.0
 Create new file
-
-
 ### Parameter
 ```
 First parameter: Filename as full path, e.g. /test.htm
@@ -357,10 +340,10 @@ Error:
 ```
 ## [DELETE] /edit HTTP/1.0
 Delete file.
-
 ### Parameter
 ```
 First parameter: Filename as full path, e.g. /test.htm
+```
 ### Response
 ```
 [text/plain]
@@ -373,7 +356,6 @@ Error:
 ```
 ## [POST] /edit HTTP/1.0
 Upload file.
-
 ### Parameter
 ```
 Multipart upload.
