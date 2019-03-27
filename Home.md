@@ -2,8 +2,9 @@
 Here we have collected some useful information to get started with McLighting.
 
 ## Installation
-* Software installation
 * Hardware
+* Software installation
+* Connect with Wlan
 * Button control
 * GY-33
 * Remote Control
