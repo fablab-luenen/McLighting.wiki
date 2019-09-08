@@ -258,8 +258,8 @@ Returns the list of available animation modes as JSON.
   }
 ]
 ```
-## `[GET] /set_mode HTTP/1.0`
-Activates the given animation mode
+## `[GET] /all HTTP/1.0`
+Activates the given animation mode and other parameters 
 ### Parameters
 ```
 m: Animation ID (see /get_modes for a list of all IDs)
@@ -290,6 +290,14 @@ p: Value for brightness (0-255)
 ```
 ```
 s: Value for speed (0-255)
+```
+### Response
+This returns the full [GET] /status JSON
+## `[GET] /set_mode HTTP/1.0`
+Activates the given animation mode
+### Parameters
+```
+m: Animation ID (see /get_modes for a list of all IDs)
 ```
 ### Response
 This returns the full [GET] /status JSON
