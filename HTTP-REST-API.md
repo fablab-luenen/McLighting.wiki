@@ -187,7 +187,7 @@ s: Value for speed (0-255)
 ```
 ### Response
 This returns the full [GET] /status JSON
-## `[GET] /conf HTTP/1.0`
+## `[GET] /config HTTP/1.0`
 Change LED settings on the fly
 ### Parameters
 ```
