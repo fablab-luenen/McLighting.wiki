@@ -252,3 +252,9 @@ See [WS2812FX documentation](https://github.com/kitesurfer1404/WS2812FX/blob/mas
 Result:
 Will be same as ```C```
 
+## Payload: ```Ce<transitionEffect>```
+Set the transition effect option.
+Where ```<strip_fx_options>``` is a boolean 0 or 1.
+
+Result:
+Will be same as ```C```
