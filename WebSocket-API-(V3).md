@@ -66,24 +66,6 @@ Where ```<brightness>``` is the brightness as value 0-255.
 
 Result: OK
 
-## Payload: ```=<lightmode>```
-Set named mode. This is only available, if ``` define ENABLE_LEGACY_ANIMATIONS``` in ```definitions.h``` is set.
-
-Where ```<lightmode>``` is one of the following:
-
-* ```off``` (Turn all LEDs off.)
-* ```auto``` (Starts autocycling.)
-* ```tv``` (Starts TV simulator. This is only available, if ``` define ENABLE_TV``` in ```definitions.h``` is set.)
-* ```e131``` (Starts E1.31 Mode. This is only available, if ``` define ENABLE_E131``` in ```definitions.h``` is set.)
-* ```all``` (Turn all LEDs on in the given or previously set color.)
-* ```wipe``` (Turn all LEDs on in the given or previously set color, with wipe effect.)
-* ```rainbow``` (Starts rainbow effect.)
-* ```rainbowCycle``` (Starts rainbow cycle effect.)
-* ```twinklerandom``` (Starts twinklerandom effect in the given or previously set color.)
-* ```theaterchase``` (Starts theaterchase effect in the given or previously set color.)
-* ```theaterchaseRainbow``` (Starts theaterchase effect with changing colors.)
-Result: OK
-
 ## Payload: ```~```
 Only available in version 2.0 and later
 
