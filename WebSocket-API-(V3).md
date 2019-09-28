@@ -67,8 +67,6 @@ Where ```<brightness>``` is the brightness as value 0-255.
 Result: OK
 
 ## Payload: ```~```
-Only available in version 2.0 and later
-
 Gets the list of available animation modes as JSON.
 
 Result:
