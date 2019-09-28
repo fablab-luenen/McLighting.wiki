@@ -79,18 +79,6 @@ Result:
     "name":"OFF"
   },
   {
-    "mode":"tv",
-    "name":"TV"
-  },
-  {
-    "mode":"e131",
-    "name":"E131"
-  },
-  {
-    "mode":"custom",
-    "name":"CUSTOM WS"
-  },
-  {
     "mode": 0,
     "name": "Static"
   },
@@ -113,9 +101,6 @@ Set animation mode.
 Where <animation_mode_id> is on from the list you get with "~"
 or
 * ```off``` (Turn all LEDs off.)
-* ```auto``` (Starts autocycling.)
-* ```tv``` (Starts TV simulator. This is only available, if ``` define ENABLE_TV``` in ```definitions.h``` is set.)
-* ```e131``` (Starts E1.31 Mode. This is only available, if ``` define ENABLE_E131``` in ```definitions.h``` is set.)
 
 Result: OK
 
