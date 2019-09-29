@@ -99,6 +99,7 @@ Set animation mode.
 Where <animation_mode_id> is on from the list you get with "~"
 or
 * ```off``` (Turn all LEDs off.)
+* ```on```  (Turn all LEDs on to last state.) This does not work for Custom WS Mode
 
 Result: OK
 
