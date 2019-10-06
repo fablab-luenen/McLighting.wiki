@@ -224,3 +224,48 @@ Where ```<transitionEffect>``` is a boolean 0 or 1.
 
 Result:
 Will be same as ```C```
+
+## Payload: ```S```
+Get segment state info as JSON.
+
+Result:
+```
+{
+  "start":72,
+  "stop":143,
+  "fx_mode":61,
+  "speed":0,
+  "color":[0,0,11,255,0,255,0,13,0,0,0,0],
+  "ws_fxopt":48
+}
+```
+## Payload: ```Ss<segment>```
+Set the active strip segment.
+Where ```<segment>``` is an integer between 0-9.
+
+Result:
+Will be same as ```S```
+
+## Payload: ```S[<start>```
+Set the first LED of the active strip segment, starting with 0 for first LED.
+Where ```<start>``` is an integer between 0-<stop>.
+
+Result:
+Will be same as ```S```
+
+## Payload: ```S]<stop>```
+Set the last LED of the active strip segment.
+Where ```<stop>``` is an integer between <start>-<LEDCOUNT>.
+
+Result:
+Will be same as ```S```
+
+
+## Payload: ```So<strip_fx_options>```
+Set the strips ws2812fx options.
+Where ```<strip_fx_options>``` is an integer between 0-255.
+
+See [WS2812FX documentation](https://github.com/kitesurfer1404/WS2812FX/blob/master/extras/WS2812FX%20Users%20Guide.md#even-more-about-segments) for more infos.
+
+Result:
+Will be same as ```S```
