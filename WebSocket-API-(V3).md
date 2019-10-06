@@ -261,9 +261,9 @@ Result:
 Will be same as ```S```
 
 
-## Payload: ```So<strip_fx_options>```
+## Payload: ```So<segment_fx_options>```
 Set the strips ws2812fx options.
-Where ```<strip_fx_options>``` is an integer between 0-255.
+Where ```<segment_fx_options>``` is an integer between 0-255.
 
 See [WS2812FX documentation](https://github.com/kitesurfer1404/WS2812FX/blob/master/extras/WS2812FX%20Users%20Guide.md#even-more-about-segments) for more infos.
 
