@@ -6,10 +6,20 @@ This returns a JSON containing the current mode, delay, brightness and color.
 {
   "mode":5,
   "ws2812fx_mode":0,
-  "ws2812fx_mode_name":"Static",
   "speed":255,
   "brightness":43,
-  "color":[0,255,57,0,0,0,0,0,0,0,0,0]
+  "color":[0,255,57,0,0,0,0,0,0,0,0,0],
+  "ws_fxopt":48,
+  "hostname":"McLightingRGBW",
+  "mqtt_host":"",
+  "mqtt_port":1883,
+  "mqtt_user":"",
+  "mqtt_pass":"",
+  "ws_seg":2,
+  "ws_cnt":144,
+  "ws_rgbo":"GRBW",
+  "ws_pin":3,
+  "ws_trans":true
 }
 ```
 ## `[GET] /esp_status HTTP/1.0`
@@ -112,7 +122,12 @@ Gets the current strip xtra-color as WRGB HEX value.
 Value as hex WITHOUT the leading '#' , e.g. 0000FFFF.
 ```
 ## `[GET] /off HTTP/1.0`
-Turns all leds immedately off.
+Toggles all leds immedately off/on.
+### Response
+This returns the full [GET] /status JSON
+
+## `[GET] /on HTTP/1.0`
+Turns all leds immedately on with last state.
 ### Response
 This returns the full [GET] /status JSON
 
@@ -130,8 +145,7 @@ ws_rgbo:      GRBW (RGB Pixel Order: Any combination of the chars r, g, b and w.
                                   Every char is only allowed once, <ws_rgbo>
                                   must contain r, g, b, and can contain w.)
 ws_pin:       3 (0-99. GPIO PIN for data line. Valid are 16/5/4/0/2/14/12/13/15/3/1)
-ws_fxopt:     48 (0-255).
-trans_effect: 0 (0: switches transition effects off 1: on)
+ws_trans:     0 (0: switches transition effects off 1: on)
 ```
 See [WS2812FX documentation](https://github.com/kitesurfer1404/WS2812FX/blob/master/extras/WS2812FX%20Users%20Guide.md#even-more-about-segments) for more infos. regarding how to use ```<ws_fxopt>```.
 
@@ -146,7 +160,7 @@ See [WS2812FX documentation](https://github.com/kitesurfer1404/WS2812FX/blob/mas
   "ws_cnt":194,
   "ws_rgbo":"GRBW",
   "ws_pin":3,
-  "transEffect":"false"
+  "ws_trans":"false"
 }
 ```
 ## `[GET] /get_modes HTTP/1.0 (Version >= 2.0)`
