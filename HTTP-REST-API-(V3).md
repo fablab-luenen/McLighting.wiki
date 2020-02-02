@@ -146,12 +146,14 @@ Value as hex WITHOUT the leading '#' , e.g. 0000FFFF.
 ## `[GET] /off HTTP/1.0`
 Toggles all leds immedately off/on.
 ### Response
-This returns the full [GET] /status JSON
+> Warning! This request returns a simple plain text answer!
+This returns the 'OK' or 'NOK'
 
 ## `[GET] /on HTTP/1.0`
 Turns all leds immedately on with last state.
 ### Response
-This returns the full [GET] /status JSON
+> Warning! This request returns a simple plain text answer!
+This returns the 'OK' or 'NOK'
 
 ## `[GET] /config HTTP/1.0`
 Change LED settings on the fly
