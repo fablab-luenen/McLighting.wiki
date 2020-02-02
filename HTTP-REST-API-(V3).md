@@ -115,6 +115,14 @@ Gets the light status (switch on/off) as boolean value.
 0 or 1
 ```
 ## `[GET] /get_color HTTP/1.0`
+Gets the current strip main-color as RGB HEX value.
+### Response
+> Warning! This request returns a simple plain text answer!
+```
+Value as hex WITHOUT the leading '#' for RGB values only, e.g. 00FFFF.
+This is for compatiblity issues with other projects, which do not suppport WRGB.
+```
+## `[GET] /get_color1 HTTP/1.0`
 Gets the current strip main-color as WRGB HEX value.
 ### Response
 > Warning! This request returns a simple plain text answer!
