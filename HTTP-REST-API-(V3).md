@@ -147,14 +147,16 @@ Value as hex WITHOUT the leading '#' , e.g. 0000FFFF.
 Toggles all leds immedately off/on.
 ### Response
 > Warning! This request returns a simple plain text answer!
-This returns the 'OK' or 'NOK'
-
+```
+Value as TEXT 'OK' or 'NOK'
+```
 ## `[GET] /on HTTP/1.0`
 Turns all leds immedately on with last state.
 ### Response
 > Warning! This request returns a simple plain text answer!
-This returns the 'OK' or 'NOK'
-
+```
+Value as TEXT 'OK' or 'NOK'
+```
 ## `[GET] /config HTTP/1.0`
 Change LED settings on the fly
 ### Parameters
