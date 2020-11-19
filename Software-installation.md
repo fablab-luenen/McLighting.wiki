@@ -3,7 +3,7 @@ Download and install the Arduino IDE (tested with 1.8.5) from https://www.arduin
 
 In the Arduino IDE, open the preferences dialog and enter the following URL as "Additional Boards Manger URL" as shown below: http://arduino.esp8266.com/stable/package_esp8266com_index.json Preferences
 
-Close the dialoge box and go to "Tools" > "Board: <some board>" > "Boards Manager ...". Another window will pop up. Here search for "esp" and install "esp8266 by ESP8266 Community" in version 2.4.1.
+Close the dialoge box and go to "Tools" > "Board: <some board>" > "Boards Manager ...". Another window will pop up. Here search for "esp" and install "esp8266 by ESP8266 Community" in version 2.5.2.
 
 Preferences
 
