@@ -3,7 +3,7 @@ Download and install the Arduino IDE (tested with 1.8.5) from https://www.arduin
 
 In the Arduino IDE, open the preferences dialog and enter the following URL as "Additional Boards Manger URL" as shown below: http://arduino.esp8266.com/stable/package_esp8266com_index.json Preferences
 
-Close the dialoge box and go to "Tools" > "Board: <some board>" > "Boards Manager ...". Another window will pop up. Here search for "esp" and install "esp8266 by ESP8266 Community" in version 2.5.2.
+Close the dialoge box and go to "Tools" > "Board: <some board>" > "Boards Manager ...". Another window will pop up. Here search for "esp" and install "esp8266 by ESP8266 Community" in version 2.7.4.
 
 Preferences
 
@@ -24,13 +24,13 @@ Board settings
 Used Libraries
 Go to "Sketch" > "Include Library" > "Manage Libraries ..." and install the following libraries by searching for them and installing:
 
-WiFiManager by @tzapu (tested with version 0.14.0)
+WiFiManager by @tzapu (tested with version 0.15.0)
 
-WebSockets by @Links2004 (tested with version 2.1.4)
+WebSockets by @Links2004 (tested with version 2.3.0)
 
-Adafruit NeoPixel by @adafruit (tested with 1.2.3)
+Adafruit NeoPixel by @adafruit (tested with 1.7.0)
 
-ArduinoJson by @bblanchon (tested with 6.11.1)
+ArduinoJson by @bblanchon (tested with 6.17.2)
 Only when you have activated Homeassistant integration in definitions.h.
 https://arduinojson.org/
 
@@ -42,10 +42,10 @@ Needs ESPAsyncTCP:
 (Download the library repository as ZIP. Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".)
 MQTT (Alternative to AMQTT)
 
-PubSubClient by @knolleary (tested with 2.7.0) Only when you have activated MQTT in definitions.h.
+PubSubClient by @knolleary (tested with 2.8.0) Only when you have activated MQTT in definitions.h.
 WS2812FX by kitesurfer1404 (enabled by default)
 
-WS2812FX by @Harm Aldick (tested with 1.2.0)
+WS2812FX by @Harm Aldick (tested with 1.3.1)
 NeoAnimationFX by @debsahu (Alternative to WS2812FX)
 
 Go to: https://github.com/debsahu/NeoAnimationFX and download the library repository as ZIP. Load that library into to Arduino software by: "Sketch > Include Library > Add .ZIP Library".
